@@ -1,0 +1,51 @@
+name: Verify Manifests
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate JSON manifests & asset checksums
+        run: |
+          jq . manifest/stable.json > /dev/null
+          jq . manifest/beta.json > /dev/null
+          jq . assets/assets-manifest.json > /dev/null
+          python3 - <<'PY'
+          import hashlib, json, pathlib, sys
+          m = json.loads(pathlib.Path("assets/assets-manifest.json").read_text())
+          ok = True
+          for entry in m["files"]:
+              p = pathlib.Path("assets") / entry["path"]
+              if not p.exists():
+                  print(f"MISSING: {p}")
+                  ok = False
+                  continue
+              data = p.read_bytes()
+              sha = hashlib.sha256(data).hexdigest()
+              if len(data) != entry["size"] or sha != entry["sha256"]:
+                  print(f"MISMATCH: {p} size={len(data)}/{entry['size']} sha={sha}/{entry['sha256']}")
+                  ok = False
+              else:
+                  print(f"OK: {p} ({len(data)} bytes)")
+          sys.exit(0 if ok else 1)
+          PY
+
+      - name: Compile public verification API
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Check javac compilation of public-api
+        run: |
+          mkdir -p /tmp/pa-classes
+          javac -d /tmp/pa-classes public-api/*.java
+          echo "public-api compiled cleanly."
