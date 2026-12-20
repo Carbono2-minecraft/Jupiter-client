@@ -13,7 +13,7 @@ This public repository hosts the **open-source half** of Jupiter Client:
 
 ## Latest Release
 - **v1.0.0 (Minecraft `26.3`, Fabric):** [Download `jupiter-client-1.0.0-mc26.3.jar`](https://github.com/Carbono2-minecraft/Jupiter-client/releases/download/v1.0.0/jupiter-client-1.0.0-mc26.3.jar)
-- **SHA-256:** `1d08f3c590da080740c7232fde0cabf74bef0fcd2d2f29e3cd75fc7b87ee5f5f`
+- **SHA-256:** `444e2b682ae996ac5444b9b9bd4fa1482d13da74c55ad37e43c995b0f01b64df`
 - **Requirements:** Fabric Loader `>=0.18.4`, Fabric API, Java `25`
 
 Drop the JAR into `.minecraft/mods/` and launch Fabric — no custom launcher required. Theme backdrops and update manifests sync automatically from this public repository.
