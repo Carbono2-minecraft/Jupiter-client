@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "repository": "https://github.com/Carbono2-minecraft/Jupiter-client",
+  "files": [
+    {
+      "path": "backdrops/jupiter_dusk.png",
+      "size": 562239,
+      "sha256": "74ca51403020854aac77ad37dbca35ed01cd57bebae3f890aed849541194da99"
+    },
+    {
+      "path": "backdrops/midnight_ice.png",
+      "size": 543662,
+      "sha256": "55c9494f37f64a762bdc059a95c1440623373eb044540dee7b83bd737e74325a"
+    },
+    {
+      "path": "backdrops/crimson_ember.png",
+      "size": 540174,
+      "sha256": "f15739b464352f8ed023dba7a032dd3d8fb73dee87e0d1f5504666c93e56c871"
+    },
+    {
+      "path": "backdrops/emerald_canopy.png",
+      "size": 514405,
+      "sha256": "5432a3bbea38018ea372b81580f1dbdbac173c43252eb328613bc59f6c45080e"
+    },
+    {
+      "path": "backdrops/pearl_light.png",
+      "size": 512180,
+      "sha256": "a6d7dba0c03837ac59bea1947b30df433a8dc147f81b343f6e3969667a762909"
+    }
+  ]
+}
