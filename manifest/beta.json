@@ -1,0 +1,24 @@
+﻿{
+  "client_name": "Jupiter Client",
+  "channel": "beta",
+  "latest_version": "1.0.0",
+  "minimum_required_version": "1.0.0",
+  "mandatory_update": false,
+  "release_date": "2026-12-20",
+  "changelog": [
+    "Fixed server MOTD RGB hex colors, formatting, emojis & real cached server favicons",
+    "Sub-pixel GPU float parallax & dust motes (eliminated integer-snap jitter)",
+    "Flagship HUD Editor with + ADD HUD drawer, direct Settings button & Properties drawer",
+    "Custom glassmorphic Minecraft Settings Hub (Video, Audio, Controls, More)",
+    "GitHub asset sync & SHA-256 verification for Carbono2-minecraft/Jupiter-client"
+  ],
+  "downloads": {
+    "26.3": {
+      "fabric": {
+        "download_url": "https://github.com/Carbono2-minecraft/Jupiter-client/releases/download/v1.0.0/jupiter-client-1.0.0-mc26.3.jar",
+        "sha256": "0a676215ec6450238afd7e118f4b64659c8f8791b1565df608068c1c61c2fc9f"
+      }
+    }
+  },
+  "signature": ""
+}
