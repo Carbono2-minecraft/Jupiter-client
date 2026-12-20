@@ -15,5 +15,5 @@ Jupiter Client stores **all** user data locally under `.minecraft/jupiter-client
 - `backups/` — Rolling automatic config backups (last 8)
 
 ## Zero Telemetry Promise
-- Jupiter Client contacts **only** `https://github.com/Carbono2-minecraft/Jupiter-client` (`raw.githubusercontent.com`): fetching update manifests (`main/manifest/stable.json` or `beta.json`) and theme backdrop assets (`main/assets/assets-manifest.json` and `main/assets/backdrops/*.png`), each verified by SHA-256.
+- Jupiter Client contacts **only** `https://github.com/Carbono2-minecraft/Jupiter-client` (`raw.githubusercontent.com`): fetching update manifests (`main/manifest/stable.json` or `beta.json`), theme backdrop assets (`main/assets/assets-manifest.json` and `main/assets/backdrops/*.png`), and main-menu banner config (`main/ads/ads.json` and referenced sponsor images).
 - No analytics, no crash-report uploads, no credential harvesting, no anti-cheat bypasses.
